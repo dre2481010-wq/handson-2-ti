@@ -1,0 +1,5 @@
+1.int dari 2number menjadi number
+2.first number membutuhkan "_" sebagai penghubung yaitu first_number
+3.class yang ditapakai menggunakan kapital huruf C
+4.membuthkan ";" di akhir codingan
+5.tdk boleh menggunakan spasi untuk menamakan kelas
